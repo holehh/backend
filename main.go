@@ -73,5 +73,6 @@ func main() {
 	app.Post("/profile/photo", handlers.UploadPhoto)
 
 	log.Println("Listening on :3000")
-	app.Listen(":3000")
+	app.Listen(":" + os.Getenv("PORT"))
 }
+
